@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wireframe - UX/UI Start</title>
+    <style>
+      :root {
+        --bg: #f5f6f8;
+        --ink: #1d2733;
+        --muted: #6c7785;
+        --line: #cfd6df;
+        --block: #ffffff;
+        --accent: #2457e6;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+      }
+
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 24px;
+        padding: 18px 40px;
+        background: #fff;
+        border-bottom: 1px solid var(--line);
+      }
+
+      nav {
+        display: flex;
+        gap: 16px;
+        color: var(--muted);
+      }
+
+      main {
+        display: grid;
+        gap: 26px;
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 34px 20px 70px;
+      }
+
+      section,
+      .block {
+        border: 2px dashed var(--line);
+        border-radius: 8px;
+        background: var(--block);
+      }
+
+      .label {
+        display: inline-flex;
+        margin-bottom: 14px;
+        padding: 5px 9px;
+        border-radius: 6px;
+        background: #e8efff;
+        color: var(--accent);
+        font-size: 13px;
+        font-weight: 700;
+      }
+
+      .hero {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+        min-height: 420px;
+        padding: 28px;
+      }
+
+      .placeholder {
+        min-height: 42px;
+        border-radius: 8px;
+        background: repeating-linear-gradient(135deg, #eef1f5 0, #eef1f5 10px, #e3e8ef 10px, #e3e8ef 20px);
+      }
+
+      .stack {
+        display: grid;
+        align-content: start;
+        gap: 14px;
+      }
+
+      .h1 {
+        height: 74px;
+        max-width: 480px;
+      }
+
+      .text {
+        height: 20px;
+      }
+
+      .text.short {
+        width: 64%;
+      }
+
+      .buttons {
+        display: flex;
+        gap: 12px;
+        margin-top: 14px;
+      }
+
+      .button {
+        width: 160px;
+        height: 46px;
+        border: 2px solid var(--accent);
+        border-radius: 8px;
+      }
+
+      .visual {
+        min-height: 320px;
+      }
+
+      .grid-4,
+      .grid-3,
+      .grid-2 {
+        display: grid;
+        gap: 18px;
+        padding: 22px;
+      }
+
+      .grid-4 {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .grid-2 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .card {
+        min-height: 150px;
+        padding: 16px;
+      }
+
+      .accordion {
+        padding: 22px;
+      }
+
+      .accordion-row {
+        height: 56px;
+        margin-bottom: 10px;
+        border-radius: 8px;
+        background: #eef1f5;
+      }
+
+      .form {
+        display: grid;
+        gap: 14px;
+        padding: 22px;
+      }
+
+      .input {
+        height: 48px;
+        border-radius: 8px;
+        background: #eef1f5;
+      }
+
+      footer {
+        padding: 24px 40px;
+        border-top: 1px solid var(--line);
+        background: #fff;
+        color: var(--muted);
+      }
+
+      @media (max-width: 800px) {
+        header,
+        nav,
+        .buttons {
+          flex-wrap: wrap;
+        }
+
+        .hero,
+        .grid-4,
+        .grid-3,
+        .grid-2 {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <strong>UX/UI Start</strong>
+      <nav aria-label="Навигация wireframe">
+        <span>О курсе</span>
+        <span>Программа</span>
+        <span>Отзывы</span>
+        <span>Регистрация</span>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="stack">
+          <span class="label">Hero-блок</span>
+          <div class="placeholder h1"></div>
+          <div class="placeholder text"></div>
+          <div class="placeholder text short"></div>
+          <div class="buttons">
+            <div class="button"></div>
+            <div class="button"></div>
+          </div>
+        </div>
+        <div class="placeholder visual" aria-label="Место под визуальный макет интерфейса"></div>
+      </section>
+
+      <section>
+        <div class="grid-4">
+          <div class="block card"><span class="label">Преимущество 1</span><div class="placeholder text"></div></div>
+          <div class="block card"><span class="label">Преимущество 2</span><div class="placeholder text"></div></div>
+          <div class="block card"><span class="label">Преимущество 3</span><div class="placeholder text"></div></div>
+          <div class="block card"><span class="label">Преимущество 4</span><div class="placeholder text"></div></div>
+        </div>
+      </section>
+
+      <section>
+        <div class="grid-2">
+          <div class="block card"><span class="label">Основная ЦА</span><div class="placeholder text"></div></div>
+          <div class="block card"><span class="label">Дополнительная ЦА</span><div class="placeholder text"></div></div>
+        </div>
+      </section>
+
+      <section class="accordion">
+        <span class="label">Аккордеон программы</span>
+        <div class="accordion-row"></div>
+        <div class="accordion-row"></div>
+        <div class="accordion-row"></div>
+        <div class="accordion-row"></div>
+      </section>
+
+      <section>
+        <div class="grid-3">
+          <div class="block card"><span class="label">Отзыв</span><div class="placeholder text"></div></div>
+          <div class="block card"><span class="label">Отзыв</span><div class="placeholder text"></div></div>
+          <div class="block card"><span class="label">Отзыв</span><div class="placeholder text"></div></div>
+        </div>
+      </section>
+
+      <section class="grid-2">
+        <div class="stack">
+          <span class="label">CTA</span>
+          <div class="placeholder h1"></div>
+          <div class="placeholder text short"></div>
+        </div>
+        <div class="form">
+          <span class="label">Форма регистрации</span>
+          <div class="input"></div>
+          <div class="input"></div>
+          <div class="button"></div>
+        </div>
+      </section>
+    </main>
+    <footer>Footer: контакты, соцсети, политика конфиденциальности</footer>
+  </body>
+</html>

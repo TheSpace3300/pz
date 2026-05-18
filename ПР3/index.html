@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ПЗ3 - интерактивный лендинг UX/UI Start</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="logo" href="#hero" aria-label="UX/UI Start">
+        <span class="logo-mark">U</span>
+        <span>UX/UI Start</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" data-menu-toggle>
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" data-nav aria-label="Основная навигация">
+        <a href="#about">О курсе</a>
+        <a href="#program">Программа</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#register">Регистрация</a>
+      </nav>
+      <a class="header-cta" href="#register">Записаться</a>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Практический онлайн-курс</p>
+          <h1>Стань UX/UI-дизайнером с нуля</h1>
+          <p class="hero-lead">Освой исследования, прототипирование и визуальный дизайн через реальные задания и ревью куратора.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#register">Записаться на курс</a>
+            <a class="button secondary" href="#program">Смотреть программу</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal" aria-label="Макет интерфейса курса">
+          <div class="mockup-window">
+            <div class="mockup-top"><span></span><span></span><span></span></div>
+            <div class="mockup-body">
+              <div class="mockup-sidebar"><span></span><span></span><span></span></div>
+              <div class="mockup-main">
+                <div class="mockup-card large"></div>
+                <div class="mockup-grid"><div></div><div></div><div></div></div>
+                <div class="mockup-lines"><span></span><span></span><span></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="section-heading reveal"><p class="eyebrow">Почему курс</p><h2>Обучение собрано вокруг практики</h2></div>
+        <div class="benefits">
+          <article class="benefit-card reveal"><span class="card-icon">01</span><h3>Реальные задачи</h3><p>Каждый модуль заканчивается UX/UI-артефактом.</p></article>
+          <article class="benefit-card reveal"><span class="card-icon">02</span><h3>Ревью куратора</h3><p>Обратная связь помогает улучшать структуру и визуальную иерархию.</p></article>
+          <article class="benefit-card reveal"><span class="card-icon">03</span><h3>Портфолио</h3><p>Финальный проект оформляется как полноценный кейс.</p></article>
+          <article class="benefit-card reveal"><span class="card-icon">04</span><h3>Гибкий темп</h3><p>Короткие уроки удобно проходить с ноутбука или телефона.</p></article>
+        </div>
+      </section>
+
+      <section class="section" id="program">
+        <div class="section-heading reveal"><p class="eyebrow">Программа</p><h2>Интерактивный аккордеон модулей</h2></div>
+        <div class="accordion reveal" data-accordion>
+          <button class="accordion-item is-open" type="button" aria-expanded="true"><span>01. Введение в UX/UI</span><small>Роли, этапы проектирования, критерии качества интерфейса.</small></button>
+          <button class="accordion-item" type="button" aria-expanded="false"><span>02. Исследование аудитории</span><small>Персоны, боли, сценарии и продуктовая гипотеза.</small></button>
+          <button class="accordion-item" type="button" aria-expanded="false"><span>03. Информационная архитектура</span><small>Site map, пользовательский путь, структура лендинга.</small></button>
+          <button class="accordion-item" type="button" aria-expanded="false"><span>04. Wireframe и прототип</span><small>Низкодетализированный макет и логика экранов.</small></button>
+          <button class="accordion-item" type="button" aria-expanded="false"><span>05. Визуальная система</span><small>Цвет, типографика, сетка, компоненты и состояния.</small></button>
+          <button class="accordion-item" type="button" aria-expanded="false"><span>06. Адаптивность</span><small>Поведение блоков на desktop, tablet и mobile.</small></button>
+        </div>
+      </section>
+
+      <section class="section" id="reviews">
+        <div class="section-heading reveal"><p class="eyebrow">Отзывы</p><h2>Модальные окна с подробностями</h2></div>
+        <div class="reviews-grid">
+          <article class="review-card reveal"><div class="avatar">АК</div><p>«За шесть недель собрала первый кейс.»</p><button type="button" data-modal-open="student-1">Подробнее</button></article>
+          <article class="review-card reveal"><div class="avatar">МР</div><p>«Ревью помогло улучшить UX-логику.»</p><button type="button" data-modal-open="student-2">Подробнее</button></article>
+          <article class="review-card reveal"><div class="avatar">НС</div><p>«Задания постепенно складываются в проект.»</p><button type="button" data-modal-open="student-3">Подробнее</button></article>
+        </div>
+      </section>
+
+      <section class="cta-band" id="register">
+        <div class="section-heading reveal"><p class="eyebrow">Регистрация</p><h2>Форма с JS-валидацией</h2><p>На этапе ПЗ3 добавлена проверка имени и email без перезагрузки.</p></div>
+        <form class="signup-form reveal" data-form novalidate>
+          <label>Имя<input type="text" name="name" autocomplete="name" placeholder="Например, Иван" required minlength="2" /></label>
+          <label>Email<input type="email" name="email" autocomplete="email" placeholder="name@example.com" required /></label>
+          <button class="button primary" type="submit">Отправить заявку</button>
+          <p class="form-message" data-form-message aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer"><p>UX/UI Start</p><p>support@uxuistart.example</p><p>Учебный лендинг для ПЗ3</p></footer>
+
+    <div class="modal" data-modal hidden>
+      <div class="modal-backdrop" data-modal-close></div>
+      <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" type="button" aria-label="Закрыть" data-modal-close>×</button>
+        <h2 id="modal-title">История студента</h2>
+        <p data-modal-text></p>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

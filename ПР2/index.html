@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ПЗ2 - HTML/CSS лендинг UX/UI Start</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="#hero">
+        <span class="logo-mark">U</span>
+        <span>UX/UI Start</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#about">О курсе</a>
+        <a href="#program">Программа</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#register">Регистрация</a>
+      </nav>
+      <a class="header-cta" href="#register">Записаться</a>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-content">
+          <p class="eyebrow">Практический онлайн-курс</p>
+          <h1>Стань UX/UI-дизайнером с нуля</h1>
+          <p class="hero-lead">
+            Освой исследования, прототипирование и визуальный дизайн через реальные задания, ревью куратора и готовый кейс для портфолио.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#register">Записаться на курс</a>
+            <a class="button secondary" href="#program">Смотреть программу</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Макет интерфейса курса">
+          <div class="mockup-window">
+            <div class="mockup-top"><span></span><span></span><span></span></div>
+            <div class="mockup-body">
+              <div class="mockup-sidebar"><span></span><span></span><span></span></div>
+              <div class="mockup-main">
+                <div class="mockup-card large"></div>
+                <div class="mockup-grid"><div></div><div></div><div></div></div>
+                <div class="mockup-lines"><span></span><span></span><span></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">Почему курс</p>
+          <h2>Обучение собрано вокруг практики</h2>
+        </div>
+        <div class="benefits">
+          <article class="benefit-card"><span class="card-icon">01</span><h3>Реальные задачи</h3><p>Каждый модуль заканчивается конкретным UX/UI-артефактом.</p></article>
+          <article class="benefit-card"><span class="card-icon">02</span><h3>Ревью куратора</h3><p>Обратная связь помогает улучшать логику и визуальную иерархию.</p></article>
+          <article class="benefit-card"><span class="card-icon">03</span><h3>Портфолио</h3><p>Финальный проект оформляется как полноценный учебный кейс.</p></article>
+          <article class="benefit-card"><span class="card-icon">04</span><h3>Гибкий темп</h3><p>Короткие уроки удобно проходить с ноутбука или телефона.</p></article>
+        </div>
+      </section>
+
+      <section class="section split-section">
+        <div class="section-heading">
+          <p class="eyebrow">Для кого</p>
+          <h2>Курс помогает быстро проверить профессию</h2>
+        </div>
+        <div class="audience-panel">
+          <div><h3>Основная аудитория</h3><p>Студенты и начинающие специалисты 18-35 лет.</p></div>
+          <div><h3>Вторичная аудитория</h3><p>Специалисты 25-40 лет, которые хотят сменить направление.</p></div>
+        </div>
+      </section>
+
+      <section class="section" id="program">
+        <div class="section-heading">
+          <p class="eyebrow">Программа</p>
+          <h2>8 модулей от исследования до защиты кейса</h2>
+        </div>
+        <div class="program-grid">
+          <article>01. Введение в UX/UI</article>
+          <article>02. Исследование аудитории</article>
+          <article>03. Информационная архитектура</article>
+          <article>04. Wireframe и прототип</article>
+          <article>05. Визуальная система</article>
+          <article>06. Адаптивность</article>
+          <article>07. Интерактивность</article>
+          <article>08. Защита проекта</article>
+        </div>
+      </section>
+
+      <section class="section" id="reviews">
+        <div class="section-heading">
+          <p class="eyebrow">Отзывы</p>
+          <h2>Студенты ценят понятный путь</h2>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card"><div class="avatar">АК</div><p>За шесть недель собрала первый кейс и поняла, как объяснять решения.</p></article>
+          <article class="review-card"><div class="avatar">МР</div><p>Ревью помогло увидеть, где интерфейс помогает пользователю, а где мешает.</p></article>
+          <article class="review-card"><div class="avatar">НС</div><p>Задания короткие, но постепенно складываются в полноценный проект.</p></article>
+        </div>
+      </section>
+
+      <section class="cta-band" id="register">
+        <div class="section-heading">
+          <p class="eyebrow">Регистрация</p>
+          <h2>Оставьте заявку на ближайший поток</h2>
+          <p>На этапе ПЗ2 форма сверстана визуально, без JavaScript-валидации.</p>
+        </div>
+        <form class="signup-form">
+          <label>Имя<input type="text" placeholder="Например, Иван" /></label>
+          <label>Email<input type="email" placeholder="name@example.com" /></label>
+          <button class="button primary" type="button">Отправить заявку</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>UX/UI Start</p>
+      <p>support@uxuistart.example</p>
+      <p>Учебный лендинг для ПЗ2</p>
+    </footer>
+  </body>
+</html>
