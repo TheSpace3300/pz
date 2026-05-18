@@ -15,8 +15,6 @@
 
 https://www.figma.com/design/PpjXs9ndP1B0TgPRB0nE2A?node-id=5-2
 
-Сейчас Figma MCP упирается в лимит Starter-плана, поэтому автоматическое редактирование фрейма недоступно до сброса лимита.
-
 ## Локальный запуск
 
 Финальный сайт можно открыть напрямую:
@@ -39,18 +37,4 @@ http://localhost:8000
 
 ## Деплой на GitHub Pages
 
-В проект добавлен workflow:
-
-```text
-.github/workflows/pages.yml
-```
-
-Он публикует папку `ПР4` на GitHub Pages при push в ветку `main`.
-
-Чтобы деплой заработал:
-
-1. Создайте пустой репозиторий на GitHub.
-2. Выполните команды из файла `deploy-commands.txt`.
-3. В GitHub откройте `Settings -> Pages`.
-4. В разделе `Build and deployment` выберите `GitHub Actions`.
-5. После push откройте вкладку `Actions` и дождитесь завершения workflow.
+Workflow `.github/workflows/pages.yml` публикует папку `ПР4` на GitHub Pages при push в ветку `main`.
